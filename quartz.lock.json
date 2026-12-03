@@ -58,8 +58,8 @@
     "quartz-navigations": {
       "source": "github:boxi-os/quartz-navigations",
       "resolved": "https://github.com/boxi-os/quartz-navigations.git",
-      "commit": "a01a2877ea1a2b9a7ab276fe5f9e39cb784dad00",
-      "installedAt": "2026-11-21T23:27:49.587Z"
+      "commit": "12916a6374026adfb622b50df11ea7f470855f38",
+      "installedAt": "2026-12-03T16:12:22.488Z"
     }
   }
 }
